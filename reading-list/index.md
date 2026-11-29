@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-11-29-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-11-29</time>
+    </div>
+    <h2>全球货币政策、家庭金融与流动性风险多维观察</h2>
+    <p>美联储 FEDS Notes 精选 5 篇：全球货币政策评估、家庭非正式支持网络、美国 FDI 动态、基金流动性错配风险与新兴市场大宗商品周期。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#货币政策 #家庭金融 #流动性风险</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-11-29-tech-daily/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge tech">📰 技术速递</span><time>2026-11-29</time></div><h2>Transformer · 大模型训练 · 推理加速 · MoE</h2><p>今日精选 7 篇深度技术文章，覆盖 Transformer · 大模型训练 · 推理加速 · MoE。</p><div class="rl-meta"><span class="rl-source">arXiv / PyTorch / HuggingFace</span><span class="rl-tags">Transformer · 大模型训练 · 推理加速</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-11-28-finance-daily/">
   <div class="rl-accent"></div>
