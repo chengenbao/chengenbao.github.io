@@ -263,11 +263,13 @@
       "https://huggingface.co/blog/training-swarms"
     ],
     "2026-11-29": [
-      "https://www.marktechpost.com/2026/11/23/27-ai-cybersecurity-terms/",
-      "https://pytorch.org/blog/explore-the-pytorch-day-china-2026-schedule/",
-      "https://pytorch.org/blog/pytorch-ambassador-community-highlights-november-2026/",
-      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+      "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+      "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
+      "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin/",
+      "https://huggingface.co/blog/moe-expert-streaming",
+      "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
+      "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+      "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
     ]
   },
   "finance": {
