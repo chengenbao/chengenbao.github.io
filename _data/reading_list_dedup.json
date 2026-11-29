@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-10-29": [
-      "https://arxiv.org/abs/2610.37033",
-      "https://arxiv.org/abs/2610.33298",
-      "https://arxiv.org/abs/2610.37466",
-      "https://arxiv.org/abs/2610.33360",
-      "https://arxiv.org/abs/2610.33368",
-      "https://arxiv.org/abs/2610.36734",
-      "https://arxiv.org/abs/2610.36347"
-    ],
     "2026-10-30": [
       "https://pytorch.org/blog/pytorch-2-15-release-blog/",
       "https://pytorch.org/blog/torchtitan-update-new-sota-models-performance-at-scale-titanrl/",
@@ -270,7 +261,8 @@
       "https://arxiv.org/abs/2611.33428",
       "https://arxiv.org/abs/2611.33197",
       "https://huggingface.co/blog/training-swarms"
-    ]
+    ],
+    "2026-11-29": []
   },
   "finance": {
     "2026-10-29": [
