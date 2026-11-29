@@ -33,7 +33,7 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
-<a class="rl-card tech" href="/reading-list/2026-11-29-tech-daily/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge tech">📰 技术速递</span><time>2026-11-29</time></div><h2>前沿技术 · 深度学习 · 检索增强</h2><p>今日精选 5 篇深度技术文章，覆盖 前沿技术 · 深度学习 · 检索增强。</p><div class="rl-meta"><span class="rl-source">arXiv / PyTorch / HuggingFace</span><span class="rl-tags">前沿技术 · 深度学习 · 检索增强</span></div></div></a>
+<a class="rl-card tech" href="/reading-list/2026-11-29-tech-daily/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge tech">📰 技术速递</span><time>2026-11-29</time></div><h2>Transformer · 大模型训练 · 推理加速 · MoE</h2><p>今日精选 7 篇深度技术文章，覆盖 Transformer · 大模型训练 · 推理加速 · MoE。</p><div class="rl-meta"><span class="rl-source">arXiv / PyTorch / HuggingFace</span><span class="rl-tags">Transformer · 大模型训练 · 推理加速</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-11-28-finance-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
