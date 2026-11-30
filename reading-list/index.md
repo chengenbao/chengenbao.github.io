@@ -33,6 +33,7 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card math" href="/reading-list/2026-11-30-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-11-30</time></div><h2>斐波那契模3的周期求和 / 限制连续字母序列的模12余数</h2><p>AMC 真题两题：递推数列模周期 + 限制连续字母的递推计数取模</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">组合 · 概率</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-11-30-finance-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
