@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-10-30": [
-      "https://pytorch.org/blog/pytorch-2-15-release-blog/",
-      "https://pytorch.org/blog/torchtitan-update-new-sota-models-performance-at-scale-titanrl/",
-      "https://pytorch.org/blog/accelerating-pytorch-on-amd-gpus-with-flydsl/",
-      "https://pytorch.org/blog/from-ktir-to-spyrecode-an-mlir-dataflow-backend-for-ibm-spyre/",
-      "http://arxiv.org/abs/2610.37645v1",
-      "http://arxiv.org/abs/2610.37642v1",
-      "http://arxiv.org/abs/2610.34907v1"
-    ],
     "2026-10-31": [
       "https://pytorch.org/blog/optimizing-streaming-speech-recognition-on-arm-edge-devices-with-executorch/",
       "https://pytorch.org/blog/from-ktir-to-spyrecode-an-mlir-dataflow-backend-for-ibm-spyre/",
@@ -270,6 +261,13 @@
       "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
       "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
       "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
+    ],
+    "2026-11-30": [
+      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+      "https://huggingface.co/blog/video-trainium3",
+      "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
+      "https://huggingface.co/blog/token-pooling",
+      "https://huggingface.co/blog/agentic-evals"
     ]
   },
   "finance": {
