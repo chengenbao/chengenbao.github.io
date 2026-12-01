@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-01-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-01</time>
+    </div>
+    <h2>货币政策新解 · AI自动化财政压力 · 电力市场与供应链</h2>
+    <p>宏观、财政、国际能源、产业组织与数字经济五篇精选</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv econ</span>
+      <span class="rl-tags">#宏观 #数字经济 #国际</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-01-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
