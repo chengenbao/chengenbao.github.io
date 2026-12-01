@@ -271,13 +271,6 @@
     ]
   },
   "finance": {
-    "2026-10-31": [
-      "https://www.federalreserve.gov/econres/notes/feds-notes/treasury-issuance-and-dealer-balance-sheets-20261030.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/measuring-mutual-fund-liquidity-with-n-port-20260508.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/a-news-based-approach-to-measuring-shortages-and-their-effects-on-the-global-economy-20260626.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/wage-and-income-growth-expectations-before-during-and-after-the-pandemic-period-20260413.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/banks-in-the-age-of-stablecoins-lessons-from-their-historical-responses-to-financial-innovations-20260501.html"
-    ],
     "2026-11-01": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/pricing-sentiment-measuring-input-cost-pressure-from-ism-survey-responses-20261001.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/which-states-are-most-exposed-to-tariff-increases-a-new-measure-based-on-the-consumption-channel-20260903.html",
@@ -476,6 +469,13 @@
       "https://www.federalreserve.gov/econres/notes/feds-notes/beyond-aggregates-measuring-manufacturing-subsector-heterogeneity-business-trends-and-outlook-survey-20261001.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/why-gold-didnt-actually-overtake-treasury-securities-as-the-worlds-favorite-reserve-asset-20260903.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/a-decade-of-u-s-cross-border-payments-efforts-20260826.html"
+    ],
+    "2026-12-01": [
+      "http://arxiv.org/abs/2611.34722v1",
+      "http://arxiv.org/abs/2611.34234v1",
+      "http://arxiv.org/abs/2611.37691v1",
+      "http://arxiv.org/abs/2611.37124v1",
+      "http://arxiv.org/abs/2611.35740v1"
     ]
   }
 }
