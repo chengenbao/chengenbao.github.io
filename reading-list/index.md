@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-02-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-02</time>
+    </div>
+    <h2>FP4训练 · 稀疏推理缓存 · 编译器内核 · 优化器理论 · OS调度</h2>
+    <p>精选 6 篇覆盖低精度训练、KV 缓存、GPU 内核融合与内核调度的深度技术文章。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">FP4 · KV Cache · TorchInductor · Muon · Linux</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-01-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-01</time></div><h2>韦达定理与盒子体积 / 委员会分工的计数</h2><p>用韦达定理求新盒子体积，用阶乘指数统计委员会分工中的因子 3</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数 · 组合</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-01-finance-daily/">
   <div class="rl-accent"></div>
