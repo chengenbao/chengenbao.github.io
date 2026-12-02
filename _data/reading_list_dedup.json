@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-01": [
-      "https://pytorch.org/blog/torchtitan-update-new-sota-models-performance-at-scale-titanrl/",
-      "https://pytorch.org/blog/accelerating-pytorch-on-amd-gpus-with-flydsl/",
-      "https://pytorch.org/blog/from-ktir-to-spyrecode-an-mlir-dataflow-backend-for-ibm-spyre/",
-      "https://huggingface.co/blog/1_58_llm_extreme_quantization",
-      "https://huggingface.co/blog/kv-cache-quantization",
-      "https://huggingface.co/blog/native-speed-vllm-transformers-backend",
-      "https://huggingface.co/blog/accelerate-nd-parallel"
-    ],
     "2026-11-02": [
       "https://huggingface.co/blog/grpo-with-trl-ifstruct",
       "https://huggingface.co/blog/Hcompany/neomme",
@@ -268,6 +259,14 @@
       "https://arxiv.org/abs/2611.36480v1",
       "https://arxiv.org/abs/2611.35524v1",
       "https://arxiv.org/abs/2611.37952v1"
+    ],
+    "2026-12-02": [
+      "https://arxiv.org/abs/2611.39032",
+      "https://arxiv.org/abs/2611.39751",
+      "https://pytorch.org/blog/torchtlx/",
+      "https://arxiv.org/abs/2611.41720",
+      "https://arxiv.org/abs/2611.41906",
+      "https://arxiv.org/abs/2611.35429"
     ]
   },
   "finance": {
