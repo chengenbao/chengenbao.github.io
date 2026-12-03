@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-03-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-03</time>
+    </div>
+    <h2>GPU 内核编译 · 推理加速 · 状态压缩 · Linux 内核</h2>
+    <p>7 篇技术好文：Helion 编译期启发式、TorchTLX 多架构内核、序列与循环状态压缩、Linux 调度与内存回收</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">Helion · TorchTLX · 序列压缩 · 内核调度</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-02-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-02</time></div><h2>不等式符号判定 / 直线斜率夹角</h2><p>AMC 竞赛真题：代数不等式恒正判断 + 解析几何斜率夹角</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数 · 几何</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-02-finance-daily/">
   <div class="rl-accent"></div>
