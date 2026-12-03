@@ -33,6 +33,7 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card math" href="/reading-list/2026-12-03-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-03</time></div><h2>进制循环小数 / 子集计数</h2><p>AMC 12 真题：k 进制循环小数求底数 + 最小元素等于元素个数的子集计数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">数论, 组合, AMC12</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-03-finance-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
