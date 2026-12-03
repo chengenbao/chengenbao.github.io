@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-02": [
-      "https://huggingface.co/blog/grpo-with-trl-ifstruct",
-      "https://huggingface.co/blog/Hcompany/neomme",
-      "https://huggingface.co/blog/hf-torchtpu",
-      "https://huggingface.co/blog/mps-pytorch-2-15",
-      "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
-      "https://huggingface.co/blog/ibm-research/granite-timeseries-ensemble-r1",
-      "https://huggingface.co/blog/webgpu-kernels"
-    ],
     "2026-11-03": [
       "https://arxiv.org/abs/2610.41919",
       "https://arxiv.org/abs/2604.26103",
@@ -267,6 +258,15 @@
       "https://arxiv.org/abs/2611.41720",
       "https://arxiv.org/abs/2611.41906",
       "https://arxiv.org/abs/2611.35429"
+    ],
+    "2026-12-03": [
+      "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
+      "https://pytorch.org/blog/torchtlx/",
+      "http://arxiv.org/abs/2612.02368v1",
+      "http://arxiv.org/abs/2612.02307v1",
+      "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
+      "http://arxiv.org/abs/2611.35429v1",
+      "http://arxiv.org/abs/2612.02176v1"
     ]
   },
   "finance": {
