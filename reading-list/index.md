@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-03-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-03</time>
+    </div>
+    <h2>商品生产韧性 · 中美投资脱钩 · 关税冲击 · 对冲基金国债 · AI经济</h2>
+    <p>美联储 FEDS Notes 五篇精选：商品生产韧性、中美投资脱钩、关税地区冲击、对冲基金国债敞口与 AI 经济影响。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#宏观 #国际 #金融市场 #AI经济</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card tech" href="/reading-list/2026-12-03-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
