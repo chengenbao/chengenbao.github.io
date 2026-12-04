@@ -270,13 +270,6 @@
     ]
   },
   "finance": {
-    "2026-11-03": [
-      "https://www.federalreserve.gov/econres/notes/feds-notes/do-major-technology-advancements-lead-to-overinvestment-20260706.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/the-slow-climb-how-tariffs-gradually-raised-retail-prices-in-2025-20260305.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/payment-stablecoins-and-cross-border-payments-benefits-and-implications-for-monetary-policy-20260330.html",
-      "https://arxiv.org/abs/2610.41103",
-      "https://arxiv.org/abs/2610.41447"
-    ],
     "2026-11-04": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/the-international-role-of-the-us-dollar-post-covid-edition-20230623.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/how-do-trade-disruptions-affect-inflation-20250228.html",
@@ -475,6 +468,13 @@
       "https://www.federalreserve.gov/econres/notes/feds-notes/which-states-are-most-exposed-to-tariff-increases-a-new-measure-based-on-the-consumption-channel-20260903.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/decomposing-hedge-funds-u-s-treasury-exposures-20260622.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/the-ai-buildout-and-the-economy-publicly-available-data-to-assess-ais-impact-20260717.html"
+    ],
+    "2026-12-04": [
+      "https://arxiv.org/abs/2612.03200v1",
+      "https://arxiv.org/abs/2612.01013v1",
+      "https://arxiv.org/abs/2612.02245v1",
+      "https://arxiv.org/abs/2612.02530v1",
+      "https://arxiv.org/abs/2612.01859v1"
     ]
   }
 }
