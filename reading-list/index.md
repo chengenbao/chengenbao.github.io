@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-04-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-04</time>
+    </div>
+    <h2>线性注意力 · KV缓存压缩 · MoE推理加速 · 分布式推理 · RL后训练 · GPU内核 · OS内核</h2>
+    <p>精选 7 篇深度技术文章，聚焦大模型推理加速、内存系统优化与底层内核前沿进展</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">线性注意力 · KV Cache · MoE · GPU内核 · Linux内核</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-03-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-03</time></div><h2>进制循环小数 / 子集计数</h2><p>AMC 12 真题：k 进制循环小数求底数 + 最小元素等于元素个数的子集计数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">数论, 组合, AMC12</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-03-finance-daily/">
   <div class="rl-accent"></div>
