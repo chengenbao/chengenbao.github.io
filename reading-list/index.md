@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-04-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-04</time>
+    </div>
+    <h2>平台定价、加密资产风险与全球供应链重构</h2>
+    <p>从亚马逊 Buy Box 定价、中国高教均衡、量子时代加密资产敞口，到全球电池材料贸易重构与储能充裕性。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv econ</span>
+      <span class="rl-tags">#平台经济 #加密资产 #全球贸易 #能源经济</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card tech" href="/reading-list/2026-12-04-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
