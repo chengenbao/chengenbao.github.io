@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-05-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-05</time>
+    </div>
+    <h2>推测解码加速、自适应注意力、MoE 权重编译与模型融合</h2>
+    <p>精选推测解码加速、自适应注意力、Transformer→Mamba2 架构转换、LoRA 融合与程序权重编译等前沿进展</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">推测解码 · 注意力 · Mamba2 · LoRA · MoE</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-04-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-04</time></div><h2>随机除数的整除概率 / 三数对称和</h2><p>从除数整除概率到三数对称和，两道 AMC 真题练手</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">概率, 代数</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-04-finance-daily/">
   <div class="rl-accent"></div>
