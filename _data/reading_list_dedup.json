@@ -1,13 +1,5 @@
 {
   "tech": {
-    "2026-11-04": [
-      "https://pytorch.org/blog/announcing-the-special-interest-group-sig-for-ray-on-accelerators/",
-      "https://huggingface.co/blog/allenai/statebench",
-      "https://huggingface.co/blog/ibm-research/palette-deck-building",
-      "https://huggingface.co/blog/cwe-bench",
-      "https://huggingface.co/blog/transformers-mic",
-      "https://huggingface.co/blog/announcing-project-protostar"
-    ],
     "2026-11-05": [
       "https://arxiv.org/abs/2611.00172",
       "https://arxiv.org/abs/2611.00244",
@@ -267,6 +259,15 @@
       "https://arxiv.org/abs/2612.02728",
       "https://pytorch.org/blog/tlx-ops-bridging-kernel-research-and-real-world-performance/",
       "https://arxiv.org/abs/2612.03917"
+    ],
+    "2026-12-05": [
+      "https://arxiv.org/abs/2612.06227v1",
+      "https://arxiv.org/abs/2612.06276v1",
+      "https://arxiv.org/abs/2612.04814",
+      "https://arxiv.org/abs/2612.04818",
+      "https://arxiv.org/abs/2612.05001",
+      "https://arxiv.org/abs/2612.04520",
+      "https://arxiv.org/abs/2612.06298v1"
     ]
   },
   "finance": {
