@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-06-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-06</time>
+    </div>
+    <h2>推理加速与 GPU 系统前沿：注意力并行、存内计算与分布式部署</h2>
+    <p>精选 7 篇聚焦 LLM 推理加速、GPU 内核、存内计算与分布式部署的前沿论文。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">LLM推理 · GPU · 存内计算 · 分布式 · 编译器</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-05-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-05</time></div><h2>等差数列三角形面积 / LCM与GCD定整数</h2><p>余弦定理求三角形面积 · 质因数指数夹逼定整数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">几何 · 数论</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-05-finance-daily/">
   <div class="rl-accent"></div>
