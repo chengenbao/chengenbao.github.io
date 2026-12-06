@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-06-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-06</time>
+    </div>
+    <h2>全球货币政策转向与金融稳定新议程</h2>
+    <p>美联储会议纪要、银行准备金调查，与欧央行宏观审慎、AI 机遇及英国证券化改革。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / ECB / BOE</span>
+      <span class="rl-tags">#货币政策 #金融稳定</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-06-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
