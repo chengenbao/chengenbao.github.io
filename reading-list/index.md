@@ -33,6 +33,7 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card math" href="/reading-list/2026-12-06-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-06</time></div><h2>01串递推计数 / 完全平方因子概率</h2><p>递推计数与古典概率：AMC 组合 + 概率双题</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">组合,概率</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-06-finance-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
