@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-06": [
-      "https://arxiv.org/abs/2611.05419",
-      "https://arxiv.org/abs/2611.05751",
-      "https://arxiv.org/abs/2611.05906",
-      "https://arxiv.org/abs/2607.04031",
-      "https://arxiv.org/abs/2611.06079",
-      "https://arxiv.org/abs/2611.05804",
-      "https://arxiv.org/abs/2611.05591"
-    ],
     "2026-11-07": [
       "https://arxiv.org/abs/2611.07232",
       "https://arxiv.org/abs/2611.07263",
@@ -268,6 +259,14 @@
       "https://arxiv.org/abs/2612.05572v1",
       "https://arxiv.org/abs/2612.05714v1",
       "https://arxiv.org/abs/2612.06029v1"
+    ],
+    "2026-12-07": [
+      "http://arxiv.org/abs/2612.06227v1",
+      "http://arxiv.org/abs/2612.06029v1",
+      "http://arxiv.org/abs/2612.06276v1",
+      "http://arxiv.org/abs/2612.06003v1",
+      "http://arxiv.org/abs/2612.06223v1",
+      "http://arxiv.org/abs/2612.06303v1"
     ]
   },
   "finance": {
