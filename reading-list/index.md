@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-07-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-07</time>
+    </div>
+    <h2>全球失衡·关税物价·稳定币·后疫情通胀</h2>
+    <p>从全球失衡的金融视角，到关税推升物价、稳定币跨境支付与后疫情通胀机制，多维透视当前宏观金融议题。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#全球失衡 #关税 #稳定币 #通胀</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card tech" href="/reading-list/2026-12-07-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
