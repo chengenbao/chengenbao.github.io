@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-08-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-08</time>
+    </div>
+    <h2>全球贸易韧性、回购市场稳定与欧洲能源展望</h2>
+    <p>5 篇美联储 FEDS Notes 精选：贸易不确定性创新高下的韧性、对冲基金回购折扣、AI 与利率、欧洲天然气库存、全球供应链溢出。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#宏观 #国际贸易 #金融市场 #能源 #供应链</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-08-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
