@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-08-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-08</time>
+    </div>
+    <h2>每日技术速递：推理加速、量化与训练效率</h2>
+    <p>7 篇精选：CoRe-Draft 批量推测解码、LoD 6 倍注意力加速与 INT4 KV 缓存、1.58-bit 三值网络、潜在推理坍缩、Procrustes 嵌入初始化、AUTOSAR 调度表、跨源同策略蒸馏。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">推测解码 · INT4量化 · 蒸馏 · 实时OS</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-07-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-07</time></div><h2>多项式根长方体体积 / 小球入箱概率之比</h2><p>韦达定理求长方体体积 · 小球入箱的古典概型之比</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数 · 组合</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-07-finance-daily/">
   <div class="rl-accent"></div>
