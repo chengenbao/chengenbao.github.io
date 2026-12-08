@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-07": [
-      "https://arxiv.org/abs/2611.07232",
-      "https://arxiv.org/abs/2611.07263",
-      "https://arxiv.org/abs/2611.07025",
-      "https://arxiv.org/abs/2611.08299",
-      "https://arxiv.org/abs/2611.07559",
-      "https://arxiv.org/abs/2611.07506",
-      "https://arxiv.org/abs/2611.07238"
-    ],
     "2026-11-08": [
       "https://huggingface.co/blog/mistral-large4",
       "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
@@ -267,6 +258,15 @@
       "http://arxiv.org/abs/2612.06003v1",
       "http://arxiv.org/abs/2612.06223v1",
       "http://arxiv.org/abs/2612.06303v1"
+    ],
+    "2026-12-08": [
+      "https://arxiv.org/abs/2612.06332",
+      "https://arxiv.org/abs/2612.06330",
+      "https://arxiv.org/abs/2612.06337",
+      "https://arxiv.org/abs/2612.06444",
+      "https://arxiv.org/abs/2612.06578",
+      "https://arxiv.org/abs/2612.07017",
+      "https://arxiv.org/abs/2612.06556"
     ]
   },
   "finance": {
