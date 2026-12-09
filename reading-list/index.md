@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-09-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-09</time>
+    </div>
+    <h2>量化推理加速 · 确定性系统 · 分布式训练</h2>
+    <p>6 篇精选：三值大模型近存解码、全栈确定性推理、投机解码自适应、长上下文提示压缩、GPU 物理综合与拜占庭鲁棒训练。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">近存计算 · 投机解码 · 确定性推理 · 分布式训练</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-08-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-08</time></div><h2>分式分解根的倒数和 / 折叠三角形的折痕长度</h2><p>分式分解中根的倒数和 & 折叠 3-4-5 三角形的折痕长度，AMC 10 竞赛真题精讲</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数, 几何</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-08-finance-daily/">
   <div class="rl-accent"></div>
