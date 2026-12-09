@@ -1,13 +1,5 @@
 {
   "tech": {
-    "2026-11-08": [
-      "https://huggingface.co/blog/mistral-large4",
-      "https://huggingface.co/blog/nvidia/cosmos-interactive-world-simulation",
-      "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
-      "https://huggingface.co/blog/phonon-tts",
-      "https://huggingface.co/blog/anylanguagemodel-1-0",
-      "https://huggingface.co/blog/allenai/toyblocks"
-    ],
     "2026-11-09": [
       "https://huggingface.co/blog/continuous_batching",
       "https://huggingface.co/blog/torch-attention-profile",
@@ -267,6 +259,14 @@
       "https://arxiv.org/abs/2612.06578",
       "https://arxiv.org/abs/2612.07017",
       "https://arxiv.org/abs/2612.06556"
+    ],
+    "2026-12-09": [
+      "https://arxiv.org/abs/2612.09494",
+      "https://arxiv.org/abs/2612.11575",
+      "https://arxiv.org/abs/2612.08211",
+      "https://arxiv.org/abs/2612.08622",
+      "https://arxiv.org/abs/2612.10129",
+      "https://arxiv.org/abs/2612.08270"
     ]
   },
   "finance": {
