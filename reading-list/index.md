@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-10-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-10</time>
+    </div>
+    <h2>避险资产再检验 · 流动性信号 · AI 与就业 · 关税落差 · 中国贸易</h2>
+    <p>精选 5 篇 Fed FEDS Notes：国债避险属性、联邦基金市场流动性信号、AI 与制造业就业、关税税率落差与中国贸易主导地位。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / BIS / WSJ / FT</span>
+      <span class="rl-tags">#宏观 #货币政策 #国际贸易</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-10-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
