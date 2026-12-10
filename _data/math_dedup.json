@@ -103,6 +103,10 @@
     "2026-12-09": [
       "https://github.com/mlian031/mathcontests/blob/master/AMC/2009/10B/21/latex.txt",
       "https://github.com/mlian031/mathcontests/blob/master/AMC/2019/10B/17/latex.txt"
+    ],
+    "2026-12-10": [
+      "https://huggingface.co/datasets/qwedsacf/competition_math#p-4f0d8ca9515d",
+      "https://huggingface.co/datasets/qwedsacf/competition_math#p-358369f9838c"
     ]
   }
 }
