@@ -271,13 +271,6 @@
     ]
   },
   "finance": {
-    "2026-11-09": [
-      "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261107~e7b86fc4ce.en.html",
-      "https://www.ft.com/content/f84c722c-99a9-4628-84dc-c42a192cb35c",
-      "https://www.ft.com/content/391bb785-0247-4c39-b53b-35007187d603",
-      "https://www.ft.com/content/0f3065ce-239e-4afb-a865-a45ef3e48c42",
-      "https://www.ft.com/content/1f153350-2377-4e48-a073-0539376eab4c"
-    ],
     "2026-11-10": [
       "https://arxiv.org/abs/2611.09208",
       "https://arxiv.org/abs/2611.09337",
@@ -477,6 +470,13 @@
       "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
       "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
       "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf"
+    ],
+    "2026-12-10": [
+      "https://www.federalreserve.gov/econres/notes/feds-notes/government-bonds-safe-haven-property-and-inflationary-pressures-20261016.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/ripples-in-the-reserve-pool-unveiling-liquidity-signals-from-the-federal-funds-market-20261016.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/ai-on-the-factory-floor-evidence-from-manufacturing-job-postings-20260930.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/mind-the-gap-announced-versus-implied-tariff-rates-in-recent-trade-policy-episodes-20260408.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/chinas-trade-dominance-and-the-role-of-industrial-policies-20260323.html"
     ]
   }
 }
