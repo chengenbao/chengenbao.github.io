@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-10-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-10</time>
+    </div>
+    <h2>大模型推理加速、可移植编译与存内计算前沿</h2>
+    <p>精选 7 篇：稀疏 GQA 加速、AMX 线性注意力内核、可移植 ML 编译、CPU 稀疏矩阵乘、DRAM 存内计算、Transformer 压缩与智能体记忆推理。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">推理加速 · 编译器 · 存内计算 · 模型压缩</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-09-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-09</time></div><h2>幂次和模 8 的余数 / 双球入箱概率</h2><p>幂次和模 8 的余数 / 双球入箱概率</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">数论, 组合</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-09-finance-daily/">
   <div class="rl-accent"></div>
