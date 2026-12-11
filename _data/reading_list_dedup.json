@@ -272,13 +272,6 @@
     ]
   },
   "finance": {
-    "2026-11-10": [
-      "https://arxiv.org/abs/2611.09208",
-      "https://arxiv.org/abs/2611.09337",
-      "https://arxiv.org/abs/2312.17123",
-      "https://arxiv.org/abs/2607.02978",
-      "https://arxiv.org/abs/2611.09834"
-    ],
     "2026-11-11": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/a-common-pattern-behind-diverging-fortunes-u-s-tariffs-and-exports-from-canada-and-mexico-20261109.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/gold-reserve-relocations-are-they-always-bad-news-for-u-s-dollar-reserves-20261109.html",
@@ -478,6 +471,13 @@
       "https://www.federalreserve.gov/econres/notes/feds-notes/ai-on-the-factory-floor-evidence-from-manufacturing-job-postings-20260930.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/mind-the-gap-announced-versus-implied-tariff-rates-in-recent-trade-policy-episodes-20260408.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/chinas-trade-dominance-and-the-role-of-industrial-policies-20260323.html"
+    ],
+    "2026-12-11": [
+      "https://www.federalreserve.gov/econres/notes/feds-notes/a-common-pattern-behind-diverging-fortunes-u-s-tariffs-and-exports-from-canada-and-mexico-20261109.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/europes-natural-gas-outlook-for-the-upcoming-winter-2026-2027-20261120.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/a-brief-history-of-bank-notes-in-the-united-states-and-some-lessons-for-stablecoins-20260206.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/ai-adoption-and-firms-job-posting-behavior-20260327.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/india-and-the-global-economy-20260408.html"
     ]
   }
 }
