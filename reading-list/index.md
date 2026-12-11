@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-11-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-11</time>
+    </div>
+    <h2>全球贸易分化、能源冬天与 AI 就业</h2>
+    <p>美联储 FEDS Notes 五篇精选：从关税下的北美出口分化、欧洲天然气库存告急，到稳定币历史镜鉴、AI 与招聘、印度经济崛起。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#财经 #宏观 #国际贸易</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-11-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
