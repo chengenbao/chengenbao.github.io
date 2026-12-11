@@ -1,13 +1,5 @@
 {
   "tech": {
-    "2026-11-10": [
-      "https://arxiv.org/abs/2611.09825",
-      "https://arxiv.org/abs/2611.09239",
-      "https://arxiv.org/abs/2606.16190",
-      "https://arxiv.org/abs/2611.08508",
-      "https://arxiv.org/abs/2611.08780",
-      "https://arxiv.org/abs/2611.08496"
-    ],
     "2026-11-11": [
       "https://pytorch.org/blog/optimizing-muse-spark-open-on-tpu-v7-with-sglang-torchtpu/",
       "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/",
@@ -268,6 +260,15 @@
       "https://arxiv.org/abs/2612.12989",
       "https://arxiv.org/abs/2506.22255",
       "https://arxiv.org/abs/2612.11982"
+    ],
+    "2026-12-11": [
+      "https://arxiv.org/abs/2612.13771",
+      "https://arxiv.org/abs/2612.14279",
+      "https://arxiv.org/abs/2612.14376",
+      "https://arxiv.org/abs/2612.14014",
+      "https://arxiv.org/abs/2612.14019",
+      "https://arxiv.org/abs/2612.14222",
+      "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/"
     ]
   },
   "finance": {
