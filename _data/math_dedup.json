@@ -107,6 +107,10 @@
     "2026-12-10": [
       "https://huggingface.co/datasets/qwedsacf/competition_math#p-4f0d8ca9515d",
       "https://huggingface.co/datasets/qwedsacf/competition_math#p-358369f9838c"
+    ],
+    "2026-12-11": [
+      "https://github.com/songsjun/AMC12_Problems/blob/main/2022_AMC_12B_Problems/Problem_10.md",
+      "https://github.com/songsjun/AMC12_Problems/blob/main/2022_AMC_12B_Problems/Problem_15.md"
     ]
   }
 }
