@@ -272,12 +272,6 @@
     ]
   },
   "finance": {
-    "2026-11-11": [
-      "https://www.federalreserve.gov/econres/notes/feds-notes/a-common-pattern-behind-diverging-fortunes-u-s-tariffs-and-exports-from-canada-and-mexico-20261109.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/gold-reserve-relocations-are-they-always-bad-news-for-u-s-dollar-reserves-20261109.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/u-s-private-credit-vehicles-institutional-structure-and-aggregate-balance-sheets-20261109.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/the-effect-of-oil-prices-on-core-inflation-recent-evidence-from-the-advanced-economies-20261109.html"
-    ],
     "2026-11-12": [
       "https://arxiv.org/abs/2611.12987",
       "https://arxiv.org/abs/2507.08244",
@@ -478,6 +472,13 @@
       "https://www.federalreserve.gov/econres/notes/feds-notes/a-brief-history-of-bank-notes-in-the-united-states-and-some-lessons-for-stablecoins-20260206.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/ai-adoption-and-firms-job-posting-behavior-20260327.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/india-and-the-global-economy-20260408.html"
+    ],
+    "2026-12-12": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018",
+      "https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410",
+      "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe",
+      "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d"
     ]
   }
 }
