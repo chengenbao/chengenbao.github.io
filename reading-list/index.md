@@ -33,6 +33,7 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card math" href="/reading-list/2026-12-12-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-12</time></div><h2>分组组队计数 / 代币分发概率</h2><p>6+6 学生分组计数 与 三人分代币概率，均为 2024 AMC 真题</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">组合, 概率</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-12-finance-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
