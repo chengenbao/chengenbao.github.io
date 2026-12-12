@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-11": [
-      "https://pytorch.org/blog/optimizing-muse-spark-open-on-tpu-v7-with-sglang-torchtpu/",
-      "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/",
-      "https://arxiv.org/abs/2611.09042",
-      "https://arxiv.org/abs/2611.09196",
-      "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-      "https://arxiv.org/abs/2611.09204",
-      "https://arxiv.org/abs/2611.09090"
-    ],
     "2026-11-12": [
       "https://arxiv.org/abs/2611.12956",
       "https://arxiv.org/abs/2611.13762",
@@ -269,6 +260,15 @@
       "https://arxiv.org/abs/2612.14019",
       "https://arxiv.org/abs/2612.14222",
       "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/"
+    ],
+    "2026-12-12": [
+      "https://arxiv.org/abs/2612.15818",
+      "https://arxiv.org/abs/2612.15895",
+      "https://arxiv.org/abs/2612.15723",
+      "https://arxiv.org/abs/2612.15931",
+      "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
+      "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "https://huggingface.co/blog/hf-s3ream"
     ]
   },
   "finance": {
