@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-12-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-12</time>
+    </div>
+    <h2>KV缓存压缩 · GPU内核生成 · 大模型训练与分布式基础设施</h2>
+    <p>从跨层 KV 缓存压缩到 GPU 内核生成评测，覆盖大模型训练、加速器工具链与大规模存储。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">KV Cache · GPU Kernel · LoRA · 分布式训练 · TPU · 性能分析</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-11-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-11</time></div><h2>正六边形周长 / 质数整除判定</h2><p>正六边形内接菱形周长 + 模运算判定质数整除性</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">几何 · 数论</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-11-finance-daily/">
   <div class="rl-accent"></div>
