@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-12-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-12</time>
+    </div>
+    <h2>美联储经济预测落地、地缘缓和压低油价、敌意收购与软商品创纪录</h2>
+    <p>美联储经济预测落地、油价与并购动态，聚焦年末政策与资产价格再定价。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / FT / WSJ</span>
+      <span class="rl-tags">#宏观 #国际 #并购</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card tech" href="/reading-list/2026-12-12-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
