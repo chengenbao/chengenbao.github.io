@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-13-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-13</time>
+    </div>
+    <h2>分布式训练 · 模型压缩 · 推理加速 · 可微仿真 · 数据基础设施</h2>
+    <p>PipeTempo 异步流水线并行、层剪枝加速、OPSD 自蒸馏、伴随方法可微仿真等前沿系统论文</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">分布式训练 · 模型压缩 · 推理加速</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-12-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-12</time></div><h2>分组组队计数 / 代币分发概率</h2><p>6+6 学生分组计数 与 三人分代币概率，均为 2024 AMC 真题</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">组合, 概率</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-12-finance-daily/">
   <div class="rl-accent"></div>
