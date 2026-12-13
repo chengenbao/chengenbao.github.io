@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-12": [
-      "https://arxiv.org/abs/2611.12956",
-      "https://arxiv.org/abs/2611.13762",
-      "https://arxiv.org/abs/2611.13860",
-      "https://arxiv.org/abs/2611.13879",
-      "https://arxiv.org/abs/2611.14356",
-      "https://arxiv.org/abs/2611.13036",
-      "https://huggingface.co/blog/token-pooling"
-    ],
     "2026-11-13": [
       "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
       "https://pytorch.org/blog/integrating-sglang-into-spyre-in-under-a-week-with-ai/",
@@ -269,6 +260,15 @@
       "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
       "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "https://huggingface.co/blog/hf-s3ream"
+    ],
+    "2026-12-13": [
+      "http://arxiv.org/abs/2612.17260v1",
+      "http://arxiv.org/abs/2612.17189v1",
+      "http://arxiv.org/abs/2612.17319v1",
+      "http://arxiv.org/abs/2612.17314v1",
+      "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
+      "http://arxiv.org/abs/2612.17256v1",
+      "https://huggingface.co/blog/ssh-post-quantum"
     ]
   },
   "finance": {
