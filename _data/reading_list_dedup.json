@@ -272,13 +272,6 @@
     ]
   },
   "finance": {
-    "2026-11-12": [
-      "https://arxiv.org/abs/2611.12987",
-      "https://arxiv.org/abs/2507.08244",
-      "https://arxiv.org/abs/2611.13715",
-      "https://arxiv.org/abs/2611.13866",
-      "https://arxiv.org/abs/2611.10731"
-    ],
     "2026-11-13": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/gold-reserve-relocations-are-they-always-bad-news-for-u-s-dollar-reserves-20261109.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/u-s-private-credit-vehicles-institutional-structure-and-aggregate-balance-sheets-20261109.html",
@@ -479,6 +472,13 @@
       "https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410",
       "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe",
       "https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d"
+    ],
+    "2026-12-13": [
+      "https://www.federalreserve.gov/econres/notes/feds-notes/residual-seasonality-in-core-consumer-price-inflation-an-update-20261211.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/mexico-in-u-s-supply-chains-lessons-from-2018-19-tariffs-20260605.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/a-news-based-approach-to-measuring-shortages-and-their-effects-on-the-global-economy-20260626.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/investor-composition-of-money-market-funds-and-its-implications-for-flow-dynamics-20260508.html"
     ]
   }
 }
