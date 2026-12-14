@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-14-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-14</time>
+    </div>
+    <h2>7 篇前沿技术速递：分布式训练 · 推理加速 · KV Cache 量化 · CXL 内存分层</h2>
+    <p>精选大模型训练/推理、量化加速、OS 内核与 GPU 异构内存方向的最新论文。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">分布式训练 · 推理加速 · 量化 · CXL · GPU</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-13-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-13</time></div><h2>三元对称方程组 / 连续整数计数</h2><p>代数对称方程组与连续整数倍数计数两道 AMC 真题</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数, 组合</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-13-finance-daily/">
   <div class="rl-accent"></div>
