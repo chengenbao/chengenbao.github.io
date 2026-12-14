@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-14-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-14</time>
+    </div>
+    <h2>技术进步、银行体系与经济不确定性</h2>
+    <p>美联储 FEDS Notes 五篇精选：科技投资、银行监管、信贷数据与经济不确定性</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / FEDS Notes</span>
+      <span class="rl-tags">#财经 #宏观 #银行监管 #信贷数据</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-14-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
