@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-13": [
-      "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
-      "https://pytorch.org/blog/integrating-sglang-into-spyre-in-under-a-week-with-ai/",
-      "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
-      "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "https://huggingface.co/blog/3d-lora-finetuning",
-      "https://huggingface.co/blog/qvac/botpsy",
-      "https://huggingface.co/blog/decision"
-    ],
     "2026-11-14": [
       "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
       "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
@@ -269,6 +260,15 @@
       "https://pytorch.org/blog/torchcodec-1-0-the-media-layer-of-pytorch/",
       "http://arxiv.org/abs/2612.17256v1",
       "https://huggingface.co/blog/ssh-post-quantum"
+    ],
+    "2026-12-14": [
+      "https://arxiv.org/abs/2612.17260",
+      "https://arxiv.org/abs/2612.17080",
+      "https://arxiv.org/abs/2612.16864",
+      "https://arxiv.org/abs/2612.16915",
+      "https://arxiv.org/abs/2612.17137",
+      "https://arxiv.org/abs/2612.13790",
+      "https://arxiv.org/abs/2612.16186"
     ]
   },
   "finance": {
