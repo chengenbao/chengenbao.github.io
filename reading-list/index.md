@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-15-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-15</time>
+    </div>
+    <h2>大模型训练与推理加速：量化 · 稀疏注意力 · 投机解码 · KV 缓存 · MoE</h2>
+    <p>精选 6 篇聚焦 LLM 系统效率的前沿论文，覆盖量化能力退化、稀疏注意力、投机解码、KV 缓存与 MoE 稳定性。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">量化 · 稀疏注意力 · 推理加速 · KV缓存 · MoE</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-14-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-14</time></div><h2>代数方程组 / 等腰梯形最大面积</h2><p>2023 AMC 12 真题：正实数方程组与等腰梯形面积最值</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数 · 几何</span></div></div></a>
 <a class="rl-card math" href="/reading-list/2026-12-14-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-14</time></div><h2>整除概率 / 圆与正三角形</h2><p>AMC 10B 整除概率 + AMC 12A 圆与正三角形相似几何，含完整推导与常见错误</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数 · 几何</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-14-finance-daily/">
