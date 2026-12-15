@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+
+<a class="rl-card finance" href="/reading-list/2026-12-15-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-15</time>
+    </div>
+    <h2>货币政策在复杂冲击下的抉择 · 生产率之谜 · 代币化市场</h2>
+    <p>美联储官员聚焦货币政策、AI 生产率之谜、全球联动与金融稳定。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Federal Reserve</span>
+      <span class="rl-tags">#货币政策 #金融科技 #宏观经济</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card tech" href="/reading-list/2026-12-15-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
