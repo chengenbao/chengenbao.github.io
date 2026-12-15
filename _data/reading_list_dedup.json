@@ -1,13 +1,5 @@
 {
   "tech": {
-    "2026-11-14": [
-      "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
-      "https://huggingface.co/blog/allenai/xybench",
-      "https://pytorch.org/blog/kvcache-meetup-korea-2026-event-recap/",
-      "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place",
-      "https://huggingface.co/blog/open-asr-leaderboard-liva"
-    ],
     "2026-11-15": [
       "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
       "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
@@ -269,6 +261,14 @@
       "https://arxiv.org/abs/2612.17137",
       "https://arxiv.org/abs/2612.13790",
       "https://arxiv.org/abs/2612.16186"
+    ],
+    "2026-12-15": [
+      "https://arxiv.org/abs/2612.17349",
+      "https://arxiv.org/abs/2612.17467",
+      "https://arxiv.org/abs/2612.17468",
+      "https://arxiv.org/abs/2612.17470",
+      "https://arxiv.org/abs/2612.17562",
+      "https://arxiv.org/abs/2612.17604"
     ]
   },
   "finance": {
