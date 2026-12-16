@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-16-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-16</time>
+    </div>
+    <h2>美联储决议、金融稳定、AI时代银行韧性、欧盟经济治理与数字欧元</h2>
+    <p>美联储 12 月 FOMC 决议、金融稳定分析、AI 时代银行韧性与数字欧元进展。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / ECB</span>
+      <span class="rl-tags">#宏观 #金融稳定 #数字欧元</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-16-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
