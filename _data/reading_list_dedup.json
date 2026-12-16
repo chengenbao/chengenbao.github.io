@@ -272,13 +272,6 @@
     ]
   },
   "finance": {
-    "2026-11-15": [
-      "https://libertystreeteconomics.newyorkfed.org/2026/11/has-u-s-monetary-policy-really-improved-a-150-year-perspective/",
-      "https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/",
-      "https://libertystreeteconomics.newyorkfed.org/2026/10/has-the-ai-boom-impacted-the-u-s-current-account/",
-      "https://libertystreeteconomics.newyorkfed.org/2026/11/how-market-position-shapes-credit-card-interest-rates/",
-      "https://libertystreeteconomics.newyorkfed.org/2026/11/banking-system-vulnerability-2026-update/"
-    ],
     "2026-11-16": [
       "https://www.brookings.edu/articles/economy-added-189000-jobs-according-to-alternative-seasonal-",
       "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies/",
@@ -480,6 +473,13 @@
       "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
       "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
       "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm"
+    ],
+    "2026-12-16": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+      "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
     ]
   }
 }
