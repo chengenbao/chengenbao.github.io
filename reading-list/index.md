@@ -33,6 +33,7 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card math" href="/reading-list/2026-12-16-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-16</time></div><h2>掷骰子累计和命中3的概率 / 整数方程的有序对计数</h2><p>概率：掷骰累计和命中3的经典分类讨论；代数：SFFT与互素平方数解整数方程</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">概率, 代数</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-16-finance-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
