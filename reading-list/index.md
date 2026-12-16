@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-16-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-16</time>
+    </div>
+    <h2>训练方法 · 架构创新 · 量化推理 · GPU 加速</h2>
+    <p>6 篇深度技术文章，覆盖 Transformer 架构、推理模型训练、持续学习、LoRA+GRPO、量化推理与 Blackwell GPU 加速。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">GPU 推理加速 · 强化学习微调 · 持续学习 · 架构创新 · 训练方法 · 量化与推理加速</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-15-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-15</time></div><h2>进位制整除 / 升降数计数</h2><p>数论：进位制整除与同余计数；组合：升数与降数的子集双射。</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">数论, 组合, AMC12, AMC10</span></div></div></a>
 
 <a class="rl-card finance" href="/reading-list/2026-12-15-finance-daily/">
