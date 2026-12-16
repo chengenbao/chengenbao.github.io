@@ -1,13 +1,5 @@
 {
   "tech": {
-    "2026-11-15": [
-      "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
-      "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
-      "https://pytorch.org/blog/executorch-webgpu-pytorch-models-on-the-gpu-in-the-browser/",
-      "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "https://huggingface.co/blog/token-pooling",
-      "https://huggingface.co/blog/cwe-bench"
-    ],
     "2026-11-16": [
       "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
       "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
@@ -269,6 +261,14 @@
       "https://arxiv.org/abs/2612.17470",
       "https://arxiv.org/abs/2612.17562",
       "https://arxiv.org/abs/2612.17604"
+    ],
+    "2026-12-16": [
+      "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+      "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+      "https://huggingface.co/blog/harness-adapters-for-all",
+      "https://huggingface.co/blog/qvac/transcribepsy2",
+      "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
     ]
   },
   "finance": {
