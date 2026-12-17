@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-16": [
-      "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
-      "https://huggingface.co/blog/ggml-org/llama-cpp-v1",
-      "https://huggingface.co/blog/token-pooling",
-      "https://huggingface.co/blog/transformers-mic",
-      "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
-      "https://huggingface.co/blog/cwe-bench",
-      "https://huggingface.co/blog/decision"
-    ],
     "2026-11-17": [
       "https://arxiv.org/abs/2611.18422",
       "https://arxiv.org/abs/2611.17785",
@@ -269,6 +260,14 @@
       "https://huggingface.co/blog/harness-adapters-for-all",
       "https://huggingface.co/blog/qvac/transcribepsy2",
       "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/"
+    ],
+    "2026-12-17": [
+      "https://arxiv.org/abs/2612.23239",
+      "https://arxiv.org/abs/2612.23087",
+      "https://arxiv.org/abs/2612.23217",
+      "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "https://arxiv.org/abs/2612.23076",
+      "https://arxiv.org/abs/2612.23077"
     ]
   },
   "finance": {
