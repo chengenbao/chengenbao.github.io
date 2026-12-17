@@ -271,12 +271,6 @@
     ]
   },
   "finance": {
-    "2026-11-16": [
-      "https://www.brookings.edu/articles/economy-added-189000-jobs-according-to-alternative-seasonal-",
-      "https://www.brookings.edu/articles/tracking-trade-amid-uncertain-and-changing-tariff-policies/",
-      "https://www.worldbank.org/en/news/press-release/2026/11/05/developing-countries-external-debt-surges-to-record-9-4-trillion",
-      "https://www.worldbank.org/en/news/press-release/2026/10/28/commodity-markets-outlook-october-2026"
-    ],
     "2026-11-17": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/the-central-bank-balance-sheet-trilemma-20260114.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/the-global-trade-effects-of-the-ai-infrastructure-boom-20260213.html",
@@ -479,6 +473,12 @@
       "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
       "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
       "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html"
+    ],
+    "2026-12-17": [
+      "https://www.federalreserve.gov/econres/notes/feds-notes/the-evolution-of-short-term-wholesale-funding-use-by-u-s-gsibs-20261215.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/slipping-through-the-cracks-how-much-do-higher-refined-product-prices-add-to-core-inflation-20261211.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/china-shock-2-0-how-china-ongoing-export-surge-differs-from-the-early-2000s-20260529.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/stablecoins-in-2025-developments-and-financial-stability-implications-20260408.html"
     ]
   }
 }
