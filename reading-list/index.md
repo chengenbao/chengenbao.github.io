@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-17-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-17</time>
+    </div>
+    <h2>银行融资 · 通胀 · 中国出口 · 稳定币</h2>
+    <p>美联储 FEDS Notes 四篇研究：GSIBs 短期批发融资演变、成品油涨价与核心通胀、中国出口激增 2.0、稳定币的金融稳定影响。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#宏观 #金融稳定</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-17-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
