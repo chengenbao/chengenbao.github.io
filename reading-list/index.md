@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-17-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-17</time>
+    </div>
+    <h2>推测解码 · 权重压缩 · 内核优化 · CUDA Profiling · 自回归架构 · 优化器</h2>
+    <p>6 篇论文/技术博客，聚焦大模型推理加速、低算力权重压缩、GPU 内核优化与训练动力学。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">推测解码 · 量化压缩 · CUDA · 内核优化 · 优化器</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-16-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-16</time></div><h2>掷骰子累计和命中3的概率 / 整数方程的有序对计数</h2><p>概率：掷骰累计和命中3的经典分类讨论；代数：SFFT与互素平方数解整数方程</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">概率, 代数</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-16-finance-daily/">
   <div class="rl-accent"></div>
