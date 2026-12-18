@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-18-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-18</time>
+    </div>
+    <h2>跨架构量化推理、编译栈与系统软件前沿</h2>
+    <p>从 MMA 算术微架构到三值量化、Triton 编译、推测解码与 Linux 内存压缩的 7 篇深度技术速递</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">量化推理 · 编译器 · 推测解码 · OS内核 · 分布式</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-17-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-17</time></div><h2>正方形分割 / 进制整除</h2><p>等腰直角三角形面积转移 与 进制整除同余计数（AMC 12 真题）</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">几何,数论,AMC12</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-17-finance-daily/">
   <div class="rl-accent"></div>
