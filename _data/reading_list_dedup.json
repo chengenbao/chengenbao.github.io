@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-17": [
-      "https://arxiv.org/abs/2611.18422",
-      "https://arxiv.org/abs/2611.17785",
-      "https://arxiv.org/abs/2611.18523",
-      "https://arxiv.org/abs/2611.17108",
-      "https://arxiv.org/abs/2611.17824",
-      "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
-      "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/"
-    ],
     "2026-11-18": [
       "http://arxiv.org/abs/2611.21370v1",
       "http://arxiv.org/abs/2611.21288v1",
@@ -268,6 +259,15 @@
       "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
       "https://arxiv.org/abs/2612.23076",
       "https://arxiv.org/abs/2612.23077"
+    ],
+    "2026-12-18": [
+      "https://arxiv.org/abs/2612.26952",
+      "https://arxiv.org/abs/2612.25365",
+      "https://arxiv.org/abs/2612.25381",
+      "https://arxiv.org/abs/2612.26034",
+      "https://arxiv.org/abs/2612.26137",
+      "https://arxiv.org/abs/2612.26051",
+      "https://pytorch.org/blog/pytorch-2-16-release-blog/"
     ]
   },
   "finance": {
