@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-18": [
-      "http://arxiv.org/abs/2611.21370v1",
-      "http://arxiv.org/abs/2611.21288v1",
-      "http://arxiv.org/abs/2611.21274v1",
-      "http://arxiv.org/abs/2611.21459v1",
-      "http://arxiv.org/abs/2611.21406v1",
-      "http://arxiv.org/abs/2611.21270v1",
-      "http://arxiv.org/abs/2611.20772v1"
-    ],
     "2026-11-19": [
       "https://arxiv.org/abs/2611.21852",
       "https://arxiv.org/abs/2611.21839",
@@ -268,6 +259,15 @@
       "https://arxiv.org/abs/2612.26137",
       "https://arxiv.org/abs/2612.26051",
       "https://pytorch.org/blog/pytorch-2-16-release-blog/"
+    ],
+    "2026-12-19": [
+      "https://arxiv.org/abs/2612.27294",
+      "https://arxiv.org/abs/2612.27978",
+      "https://arxiv.org/abs/2612.27662",
+      "https://arxiv.org/abs/2612.28865",
+      "https://arxiv.org/abs/2612.27983",
+      "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "https://arxiv.org/abs/2612.27616"
     ]
   },
   "finance": {
