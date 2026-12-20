@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-20-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-20</time>
+    </div>
+    <h2>LoRA 强化学习、分词器性能工程、vLLM 推理移植与多智能体训练</h2>
+    <p>LoRA/GRPO 强化学习、分词器 SIMD 性能工程、vLLM 推理移植、适配器路由与多智能体协作训练的最新进展</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">LoRA · 强化学习 · 分词器 · vLLM · 多智能体</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-19-math/">
   <div class="rl-accent"></div>
   <div class="rl-body">
