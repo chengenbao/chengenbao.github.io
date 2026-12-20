@@ -1,9 +1,5 @@
 {
   "sources": {
-    "2026-11-19": [
-      "https://artofproblemsolving.com/wiki/index.php/2019_AMC_10A_Problems/Problem_15",
-      "https://artofproblemsolving.com/wiki/index.php/2019_AMC_10A_Problems/Problem_17"
-    ],
     "2026-11-20": [
       "https://github.com/mlian031/mathcontests/blob/master/AMC/2019/10A/8/latex.txt",
       "https://github.com/mlian031/mathcontests/blob/master/AMC/2019/10A/11/latex.txt"
@@ -119,6 +115,10 @@
     "2026-12-19": [
       "https://amcmastery.net/question/2023_AMC12A_Problem8?lang=zh",
       "https://amcmastery.net/question/2024_AMC10A_Problem9?lang=zh"
+    ],
+    "2026-12-20": [
+      "https://amcmastery.net/question/2023_AMC12A_Problem6",
+      "https://amcmastery.net/question/2023_AMC12A_Problem9"
     ]
   }
 }
