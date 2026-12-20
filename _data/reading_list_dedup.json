@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-19": [
-      "https://arxiv.org/abs/2611.21852",
-      "https://arxiv.org/abs/2611.21839",
-      "https://arxiv.org/abs/2611.21882",
-      "https://arxiv.org/abs/2611.21677",
-      "https://arxiv.org/abs/2611.22243",
-      "https://huggingface.co/blog/moe-expert-streaming",
-      "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time"
-    ],
     "2026-11-20": [
       "https://arxiv.org/abs/2611.23339",
       "https://arxiv.org/abs/2611.24496",
@@ -268,6 +259,14 @@
       "https://arxiv.org/abs/2612.27983",
       "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
       "https://arxiv.org/abs/2612.27616"
+    ],
+    "2026-12-20": [
+      "https://huggingface.co/blog/qwen4-harness-adapters",
+      "https://huggingface.co/blog/tokenizers-v1-release",
+      "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "https://huggingface.co/blog/smolswarm",
+      "https://huggingface.co/blog/training-swarms-part-2"
     ]
   },
   "finance": {
