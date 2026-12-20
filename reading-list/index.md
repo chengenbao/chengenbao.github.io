@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-20-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-20</time>
+    </div>
+    <h2>算力管制、AI 劳动力渗透、教育适应与北欧电价市场</h2>
+    <p>覆盖科技政策、AI 经济、劳动教育与能源市场四维视角的财经精选</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv econ</span>
+      <span class="rl-tags">#算力经济 #AI #劳动力 #能源</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-20-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
