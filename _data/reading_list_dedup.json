@@ -270,12 +270,6 @@
     ]
   },
   "finance": {
-    "2026-11-19": [
-      "https://www.federalreserve.gov/econres/notes/feds-notes/heterogeneity-in-the-marginal-propensity-to-consume-among-u-s-households-20261009.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/convenience-yields-risk-premiums-and-the-interpretation-of-oil-futures-prices-during-geo-conflict-20261009.html",
-      "https://arxiv.org/abs/2505.04555",
-      "https://arxiv.org/abs/2611.22517"
-    ],
     "2026-11-20": [
       "https://arxiv.org/abs/2611.23354",
       "https://arxiv.org/abs/2607.04753",
@@ -479,6 +473,12 @@
       "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
       "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
       "https://www.theguardian.com/business/2026/dec/18/uk-car-production-lowest-level-november-since-1952"
+    ],
+    "2026-12-20": [
+      "http://arxiv.org/abs/2612.28958v1",
+      "http://arxiv.org/abs/2612.24667v1",
+      "http://arxiv.org/abs/2612.29231v1",
+      "http://arxiv.org/abs/2612.24046v1"
     ]
   }
 }
