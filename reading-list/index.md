@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-21-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-21</time>
+    </div>
+    <h2>全球央行政策分化与 2027 经济展望</h2>
+    <p>精选 5 篇宏观经济与货币政策文章，覆盖央行政策、国际宏观与全球展望。</p>
+    <div class="rl-meta">
+      <span class="rl-source">PIIE / Al Jazeera / Morningstar / CFR / CaixaBank</span>
+      <span class="rl-tags">#央行政策 #国际宏观 #全球展望</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-21-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
