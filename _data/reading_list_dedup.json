@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-20": [
-      "https://arxiv.org/abs/2611.23339",
-      "https://arxiv.org/abs/2611.24496",
-      "https://arxiv.org/abs/2611.23558",
-      "https://arxiv.org/abs/2611.23878",
-      "https://arxiv.org/abs/2611.24234",
-      "https://arxiv.org/abs/2611.24437",
-      "https://arxiv.org/abs/2611.23905"
-    ],
     "2026-11-21": [
       "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
       "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
@@ -267,6 +258,14 @@
       "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "https://huggingface.co/blog/smolswarm",
       "https://huggingface.co/blog/training-swarms-part-2"
+    ],
+    "2026-12-21": [
+      "http://arxiv.org/abs/2612.29390v1",
+      "http://arxiv.org/abs/2612.29415v1",
+      "http://arxiv.org/abs/2612.29437v1",
+      "http://arxiv.org/abs/2612.29209v1",
+      "http://arxiv.org/abs/2612.29360v1",
+      "http://arxiv.org/abs/2612.29447v1"
     ]
   },
   "finance": {
