@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-22-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-22</time>
+    </div>
+    <h2>低精度推理、分布式训练监控与系统内核优化</h2>
+    <p>精选 7 篇：bf16 递归状态停滞、2-bit 格码量化、MINT 训练监控、Linux 快速加载、逐位一致 MoE 服务、MMA 累加与集合通信抗掉队</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">量化 · 推理加速 · 分布式训练 · OS内核 · GPU架构</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-21-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-21</time></div><h2>LCM 与 GCD 定数 / 配对计数</h2><p>数论：质因数分解反推整数；组合：倍数条件下的配对计数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">数论 · 组合</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-21-finance-daily/">
   <div class="rl-accent"></div>
