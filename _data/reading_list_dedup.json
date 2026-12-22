@@ -269,12 +269,6 @@
     ]
   },
   "finance": {
-    "2026-11-21": [
-      "https://arxiv.org/abs/1910.14023",
-      "https://arxiv.org/abs/2610.01897",
-      "https://arxiv.org/abs/2408.03134",
-      "https://arxiv.org/abs/2609.37957"
-    ],
     "2026-11-22": [
       "http://arxiv.org/abs/2611.26338v1",
       "http://arxiv.org/abs/2611.26197v1",
@@ -478,6 +472,13 @@
       "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDFRV3pLUU8yMVBYWTcyMlBhQ1N2UlB6ekVwVlAxaENUWDNJTnFleVViV0Yxa1RzZVBsc1l6NjUyNnFNZTY5NWxZN0xjLVRKRlpQckliNVJKSGN3VzM3UUhNZWlrVmhQeGtlNTF4UHJlRDMxaFpqSktXZUQ5bUZ2UVNWbkJUVktzWUNDY1Z3eGRwVVJBdWVLR3B3?oc=5",
       "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNVnhQZGdlNGhDTF9pVktlR0VrRlhZVEIxdWtOSmMyVmhYRjJaQjRlTXRRZTMxWDRYZzY5TTFqZEJjY1RoVDhEeUt3X1h1MzNDeXl1UnFxM0l1SVBQVXEyaHIzallZeFdnalNIX2lKVFk?oc=5",
       "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJLWXV4LVhNWlFtUEF4bUJtUzRFNXlVeW9KODZrZnNlTHkwSUZfcV9nZzBjbWQ2V0dDclZ3bHdVWmlMSGMyZ2R5YldhN1BMclJhb3BfLVRvV0VKazFsbGNvNkotS25CLXQyOXJ0SnRzWHRJUWdpZzd3SE5MV3ZvV1Y3c1RYbGFzcnZBcFBFdlhnX01UMDNNQjFWRzhDUjFpb2J2S2xXWC1US01jOXRTS2h6bHpRRlg2dTh1S2E1eU1qNXNXc0ZFTHRIRTVhUDk0?oc=5"
+    ],
+    "2026-12-22": [
+      "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+      "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
     ]
   }
 }
