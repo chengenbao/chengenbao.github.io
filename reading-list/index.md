@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-22-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-22</time>
+    </div>
+    <h2>英央行按兵不动、美联储资本缓冲延续与批发金融市场代币化</h2>
+    <p>5 篇精选覆盖美联储资本监管与货币政策、英国通胀与利率僵局、代币化路线图及寿险再保险监管。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / Bank of England / FCA / PRA</span>
+      <span class="rl-tags">#央行政策 #金融监管 #代币化</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-22-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
