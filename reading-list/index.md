@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-23-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-23</time>
+    </div>
+    <h2>KV Cache 调度、MoE 无损卸载、微缩放量化与 NPU 编译优化</h2>
+    <p>精选 7 篇系统与合作设计论文：KV 缓存分层调度、MoE 专家卸载、SmartNIC 上下文存储、vLLM 自动调优与多引擎 NPU 编译。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">KV Cache · MoE · 量化 · NPU 编译器</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-22-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-22</time></div><h2>格点邻域的几何概率 / 倒数和变换的递推数列</h2><p>格点邻域面积占比与倒数和递推数列，AMC 10/12 经典真题两道</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">概率, 代数</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-22-finance-daily/">
   <div class="rl-accent"></div>
