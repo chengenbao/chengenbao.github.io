@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-23-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-23</time>
+    </div>
+    <h2>从阿根廷通胀到 AI 时代的市场与年金</h2>
+    <p>四篇财经研究，覆盖国际宏观、家庭金融、货币政策与服务业复杂度。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv econ</span>
+      <span class="rl-tags">#宏观 #货币政策 #家庭金融</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-23-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
