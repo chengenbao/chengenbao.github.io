@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-22": [
-      "http://arxiv.org/abs/2611.26619v1",
-      "http://arxiv.org/abs/2611.26435v1",
-      "http://arxiv.org/abs/2611.26363v1",
-      "http://arxiv.org/abs/2611.26432v1",
-      "http://arxiv.org/abs/2611.26472v1",
-      "http://arxiv.org/abs/2611.26517v1",
-      "http://arxiv.org/abs/2611.26358v1"
-    ],
     "2026-11-23": [
       "https://pytorch.org/blog/fast-by-default-compile-time-heuris",
       "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-p",
@@ -266,6 +257,15 @@
       "http://arxiv.org/abs/2612.28716v1",
       "http://arxiv.org/abs/2612.26952v1",
       "http://arxiv.org/abs/2612.27662v1"
+    ],
+    "2026-12-23": [
+      "https://arxiv.org/abs/2612.33167",
+      "https://arxiv.org/abs/2612.32217",
+      "https://arxiv.org/abs/2612.33383",
+      "https://arxiv.org/abs/2612.31832",
+      "https://arxiv.org/abs/2612.34404",
+      "https://arxiv.org/abs/2612.33574",
+      "https://arxiv.org/abs/2612.32631"
     ]
   },
   "finance": {
