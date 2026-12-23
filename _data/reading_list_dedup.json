@@ -269,12 +269,6 @@
     ]
   },
   "finance": {
-    "2026-11-22": [
-      "http://arxiv.org/abs/2611.26338v1",
-      "http://arxiv.org/abs/2611.26197v1",
-      "http://arxiv.org/abs/2611.22517v1",
-      "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2Y4OFJIb3ZGWnNHQmZicjBxSlV3cmRoVmppVm01OXJFM2FrUFltdjR5bkVpRjkyRVdQUE5WcXRQdFViSnh2VWFLbm83YlM4ck1NRWFIc2R2bE9WZjQ4bzBGVll0MG8ySXdwSnRLTE4ta21yVWYwTGJOYmdfNFhtVU5fRnNWbWvSAYwBQVVfeXFMTVJ3aHB1VkxySHItTS1FeWJjbWE1VmlQWElKb0xjRDJBbzFnX0UtTk1PV1JKVklpdVpsU2Q0SHd6XzJwYTVMVWw5bExaMk41V2JFcjZQeVowdWh3Q254QjRwb2lacmxMeGRLc04wcnpYenlmODJhTGt5Z3c3OUpUcW5fOGRQRjY1VnNILWE?oc=5"
-    ],
     "2026-11-23": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/when-productivity-booms-do-interest-rates-rise-20261120.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/increasing-international-interdependence-global-supply-chains-and-cross-border-macroeconomic-spillovers-20261120.html",
@@ -479,6 +473,12 @@
       "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
       "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance"
+    ],
+    "2026-12-23": [
+      "https://arxiv.org/abs/2612.32519",
+      "https://arxiv.org/abs/2612.32882",
+      "https://arxiv.org/abs/2612.31923",
+      "https://arxiv.org/abs/2612.34847"
     ]
   }
 }
