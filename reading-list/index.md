@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-24-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-24</time>
+    </div>
+    <h2>稀疏注意力、投机解码与 MoE 推理系统前沿</h2>
+    <p>精选 7 篇，聚焦稀疏注意力加速、自投机解码、GPU 跨 SM 同步、FP8 Softmax 与大模型 OS 抽象。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">大模型推理 · 稀疏注意力 · MoE · GPU 内核 · 操作系统</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-23-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-23</time></div><h2>等腰梯形的最大面积 / 进制数与模 16 整除计数</h2><p>等腰梯形最大面积（AM-GM）与进制数模 16 整除计数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">几何 · 数论</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-23-finance-daily/">
   <div class="rl-accent"></div>
