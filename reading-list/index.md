@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-24-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-24</time>
+    </div>
+    <h2>股市财富是缓冲而非消费燃料、eSLR 松绑提振国债做市，与能源新闻通胀预期、全球生产控制权</h2>
+    <p>美联储最新两篇 FEDS Notes 与三篇经济学前沿研究，透视消费、国债做市、通胀预期与全球生产控制权。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / arXiv econ</span>
+      <span class="rl-tags">#宏观 #消费 #国债市场 #全球价值链</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-24-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
