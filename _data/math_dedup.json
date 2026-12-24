@@ -1,9 +1,5 @@
 {
   "sources": {
-    "2026-11-23": [
-      "https://artofproblemsolving.com/wiki/index.php?title=2024_AMC_10A_Problems/Problem_13",
-      "https://artofproblemsolving.com/wiki/index.php?title=2024_AMC_10A_Problems/Problem_3"
-    ],
     "2026-11-24": [
       "https://artofproblemsolving.com/wiki/index.php/2019_AMC_10A_Problems/Problem_17",
       "https://artofproblemsolving.com/wiki/index.php/2019_AMC_10B_Problems/Problem_21"
@@ -119,6 +115,10 @@
     "2026-12-23": [
       "https://amcmastery.net/question/2023_AMC12B_Problem11?lang=zh",
       "https://amcmastery.net/question/2024_AMC10A_Problem18?lang=zh"
+    ],
+    "2026-12-24": [
+      "https://wiki.randommath.com/amc10/2024/part-b/problem-16",
+      "https://wiki.randommath.com/amc10/2020/part-a/problem-25"
     ]
   }
 }
