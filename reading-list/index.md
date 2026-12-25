@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-25-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-25</time>
+    </div>
+    <h2>稀疏索引、树形投机解码与编译器融合前沿</h2>
+    <p>聚焦长上下文索引加速、投机解码树验证、XLA/PyTorch 编译器融合、Chiplet GPU 服务与系统仿真。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">稀疏注意力 · 投机解码 · 编译器 · Chiplet GPU · 系统仿真</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-24-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-24</time></div><h2>白板奇偶操作 / 三骰最优重掷</h2><p>2024 AMC 10B 奇偶不变量极值 + 2020 AMC 10A 三骰最优重掷概率</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">组合, 概率</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-24-finance-daily/">
   <div class="rl-accent"></div>
