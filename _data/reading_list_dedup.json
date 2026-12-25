@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-24": [
-      "https://arxiv.org/abs/2611.26657",
-      "https://arxiv.org/abs/2611.26803",
-      "https://arxiv.org/abs/2611.27323",
-      "https://arxiv.org/abs/2611.27701",
-      "https://arxiv.org/abs/2611.26980",
-      "https://arxiv.org/abs/2611.27225",
-      "https://arxiv.org/abs/2611.26805"
-    ],
     "2026-11-25": [
       "https://arxiv.org/abs/2611.26747",
       "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
@@ -267,6 +258,15 @@
       "http://arxiv.org/abs/2612.36450v1",
       "http://arxiv.org/abs/2612.35933v1",
       "http://arxiv.org/abs/2612.35986v1"
+    ],
+    "2026-12-25": [
+      "https://arxiv.org/abs/2612.38694",
+      "https://arxiv.org/abs/2612.38485",
+      "https://arxiv.org/abs/2612.38023",
+      "https://arxiv.org/abs/2612.35687",
+      "https://arxiv.org/abs/2612.39729",
+      "https://arxiv.org/abs/2612.38243",
+      "https://arxiv.org/abs/2612.39343"
     ]
   },
   "finance": {
