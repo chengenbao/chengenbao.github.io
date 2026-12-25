@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-25-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-25</time>
+    </div>
+    <h2>欧美央行政策、通胀路径与私募信贷扩张</h2>
+    <p>聚焦欧央行宏观审慎与工资追踪、英国央行通胀公开信及美国私募信贷 1.9 万亿美元版图。</p>
+    <div class="rl-meta">
+      <span class="rl-source">ECB / BoE / Fed</span>
+      <span class="rl-tags">#宏观审慎 #通胀 #私募信贷</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-25-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
