@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-26-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-26</time>
+    </div>
+    <h2>黄金储备迁徙、油价冲击与通胀传导、美债发行与一级交易商承压、家庭边际消费倾向新测量</h2>
+    <p>从央行储备去美元化迷思到油价供给冲击下的通胀韧性，五篇 Fed FEDS Notes 透视 2026 年末全球宏观与微观金融主线</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#宏观 #国际储备 #通胀 #美债</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-26-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
