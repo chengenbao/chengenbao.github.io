@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-25": [
-      "https://arxiv.org/abs/2611.26747",
-      "https://pytorch.org/blog/executorch-tensorrt-pytorch-robot-policies-at-nvidia-tensorrt-speed/",
-      "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "https://arxiv.org/abs/2611.26756",
-      "https://pytorch.org/blog/2026-pytorch-foundation-contributor-awards/",
-      "https://huggingface.co/blog/allenai/robotrack",
-      "https://arxiv.org/abs/2611.26775"
-    ],
     "2026-11-26": [
       "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin/",
       "https://arxiv.org/abs/2611.31256",
@@ -267,6 +258,15 @@
       "https://arxiv.org/abs/2612.39729",
       "https://arxiv.org/abs/2612.38243",
       "https://arxiv.org/abs/2612.39343"
+    ],
+    "2026-12-26": [
+      "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "https://huggingface.co/blog/qwen4",
+      "https://pytorch.org/blog/building-the-open-intelligence-layer-quarterly-progress-across-pytorch-foundation-projects/",
+      "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+      "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+      "https://huggingface.co/blog/harness-adapters-at-scale"
     ]
   },
   "finance": {
