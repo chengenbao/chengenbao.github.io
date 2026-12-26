@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-26-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-26</time>
+    </div>
+    <h2>推测解码与混合架构进展：从端侧推理加速到分布式训练调度</h2>
+    <p>涵盖 DFlash2 草稿树、Qwen4 混合 MoE、PyTorch 2.15 / vLLM V2、微调耗时预测与 Xet 镜像分发</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">推测解码 · 混合架构 · PyTorch · vLLM · 推理加速</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-25-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-25</time></div><h2>三次多项式整数根计数 / 委员会分配的 3 进指数</h2><p>AMC 12 真题：韦达定理枚举整数根 × 无标号分组的 3-adic 赋值</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数, 组合</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-25-finance-daily/">
   <div class="rl-accent"></div>
