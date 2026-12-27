@@ -33,6 +33,23 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+
+<a class="rl-card finance" href="/reading-list/2026-12-27-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-27</time>
+    </div>
+    <h2>2027 全球风险、房价周期与产业重构</h2>
+    <p>AI 估值隐忧、全球实际房价连跌、中国税收创新高与德国汽车业转型。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / BIS / WSJ / FT</span>
+      <span class="rl-tags">#宏观 #房地产 #财政</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-27-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
