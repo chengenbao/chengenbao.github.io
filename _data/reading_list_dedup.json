@@ -270,12 +270,6 @@
     ]
   },
   "finance": {
-    "2026-11-26": [
-      "https://www.federalreserve.gov/econres/notes/feds-notes/why-has-global-trade-remained-resilient-despite-high-trade-policy-uncertainty-20261124.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/the-surprising-stability-of-hedge-fund-repo-haircuts-20261125.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/increasing-international-interdependence-global-supply-chains-and-cross-border-macroeconomic-spillovers-20261120.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/europes-natural-gas-outlook-for-the-upcoming-winter-2026-2027-20261120.html"
-    ],
     "2026-11-27": [
       "https://arxiv.org/abs/2607.09951",
       "https://arxiv.org/abs/2606.20145",
@@ -481,6 +475,13 @@
       "https://www.federalreserve.gov/econres/notes/feds-notes/treasury-issuance-and-dealer-balance-sheets-20261030.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/convenience-yields-risk-premiums-and-the-interpretation-of-oil-futures-prices-during-geo-conflict-20261009.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/heterogeneity-in-the-marginal-propensity-to-consume-among-u-s-households-20261009.html"
+    ],
+    "2026-12-27": [
+      "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759",
+      "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda",
+      "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+      "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs"
     ]
   }
 }
