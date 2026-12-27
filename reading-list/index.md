@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-27-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-27</time>
+    </div>
+    <h2>长上下文推理加速与端侧部署：预测式稀疏注意力、推测式修订、训练算法选择与线性注意力理论</h2>
+    <p>精选 7 篇聚焦 KV 缓存预取、流式 VLM 推理加速、并行离散扩散采样与线性注意力表达力的深度研究。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">LLM推理 · KV缓存 · 推测解码 · 量化压缩 · MoE</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-26-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-26</time></div><h2>指数对称式求值 / 不等式区域面积</h2><p>指数方程组换元求立方和；绝对值与二次不等式围成旋转矩形的面积</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">代数 · 几何 · AMC10</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-26-finance-daily/">
   <div class="rl-accent"></div>
