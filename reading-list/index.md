@@ -33,6 +33,7 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card math" href="/reading-list/2026-12-27-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-27</time></div><h2>循环单位数与平方等式 / 十三张卡片两轮取牌</h2><p>AMC 12 重复数字恒等式 × AMC 10 卡片两轮取牌计数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">数论, 组合</span></div></div></a>
 
 <a class="rl-card finance" href="/reading-list/2026-12-27-finance-daily/">
   <div class="rl-accent"></div>
