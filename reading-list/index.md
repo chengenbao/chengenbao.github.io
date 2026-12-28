@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-28-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-28</time>
+    </div>
+    <h2>KV 缓存压缩、低比特 Tensor Core 执行与编译/并行系统优化</h2>
+    <p>精选 6 篇大模型推理与训练系统论文，涵盖 KV 缓存 int4 共享编码、NVFP4→FP8 寄存器级转换、解耦推测解码训练、TPU 内核边界优化、通用序列流水线并行与跨 SM 同步剖析。</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">KV Cache · 量化 · 推测解码 · 编译器 · 并行训练</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-27-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-27</time></div><h2>循环单位数与平方等式 / 十三张卡片两轮取牌</h2><p>AMC 12 重复数字恒等式 × AMC 10 卡片两轮取牌计数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">数论, 组合</span></div></div></a>
 
 <a class="rl-card finance" href="/reading-list/2026-12-27-finance-daily/">
