@@ -1,13 +1,5 @@
 {
   "tech": {
-    "2026-11-27": [
-      "https://arxiv.org/abs/2611.33691",
-      "https://arxiv.org/abs/2611.33981",
-      "https://arxiv.org/abs/2611.33257",
-      "https://arxiv.org/abs/2611.33236",
-      "https://arxiv.org/abs/2611.33259",
-      "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin"
-    ],
     "2026-11-28": [
       "https://arxiv.org/abs/2611.33468",
       "https://arxiv.org/abs/2611.33174",
@@ -267,6 +259,14 @@
       "https://arxiv.org/abs/2612.39960",
       "https://arxiv.org/abs/2612.39772",
       "https://arxiv.org/abs/2612.39962"
+    ],
+    "2026-12-28": [
+      "https://arxiv.org/abs/2612.40502v1",
+      "https://arxiv.org/abs/2612.39491v1",
+      "https://arxiv.org/abs/2612.40677v1",
+      "https://arxiv.org/abs/2612.38023v1",
+      "https://arxiv.org/abs/2612.40826v1",
+      "https://arxiv.org/abs/2612.37482v1"
     ]
   },
   "finance": {
