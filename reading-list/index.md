@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-28-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-28</time>
+    </div>
+    <h2>数字货币口径、回购流动性与信用韧性</h2>
+    <p>美联储四篇研究：新型货币总量、回购与资产负债表、私募信贷替代、新兴市场韧性</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#货币政策 #信用市场</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-28-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
