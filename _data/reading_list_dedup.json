@@ -270,12 +270,6 @@
     ]
   },
   "finance": {
-    "2026-11-27": [
-      "https://arxiv.org/abs/2607.09951",
-      "https://arxiv.org/abs/2606.20145",
-      "https://arxiv.org/abs/2506.07928",
-      "https://arxiv.org/abs/2611.33584"
-    ],
     "2026-11-28": [
       "https://www.nber.org/papers/w36038",
       "https://www.nber.org/papers/w36039",
@@ -482,6 +476,12 @@
       "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda",
       "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
       "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs"
+    ],
+    "2026-12-28": [
+      "https://www.federalreserve.gov/econres/notes/feds-notes/new-forms-of-money-and-the-u-s-monetary-aggregates-20260904.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/repo-markets-and-the-feds-balance-sheet-implications-for-monetary-policy-implementation-20260826.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/private-credit-and-leveraged-loan-markets-similarities-differences-and-substitution-20260811.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/how-resilient-were-emerging-market-economies-through-the-2022-23-u-s-monetary-tightening-cycle-20260702.html"
     ]
   }
 }
