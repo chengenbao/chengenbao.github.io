@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-29-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-29</time>
+    </div>
+    <h2>异构数值一致性、扩散模型少步采样与 KV Cache 复用前沿</h2>
+    <p>6 篇深度技术速递：GPU/NPU 数值诊断、CDLM 16 步千 token 生成、循环模型 KV 复用与权重编程</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">数值一致性 · 推理加速 · KV Cache · PyTorch</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-28-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-28</time></div><h2>乒乓球赛的左右手胜场 / 取整方程的解计数</h2><p>AMC 12 真题：循环赛胜负计数与取整方程解的个数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">高中 · 概率 · 代数</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-28-finance-daily/">
   <div class="rl-accent"></div>
