@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-29-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-29</time>
+    </div>
+    <h2>AI基建重塑全球贸易、消费信贷扩容与地缘风险下的银行韧性</h2>
+    <p>五篇美联储 FEDS Notes 覆盖 AI 基础设施贸易效应、关税下的汽车进口价格、BNPL 全景、地缘风险与银行估值及全 spectrum 家庭支出统计。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes</span>
+      <span class="rl-tags">#宏观经济 #全球贸易 #消费金融 #地缘风险</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-29-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
