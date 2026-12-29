@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-28": [
-      "https://arxiv.org/abs/2611.33468",
-      "https://arxiv.org/abs/2611.33174",
-      "https://arxiv.org/abs/2611.33250",
-      "https://arxiv.org/abs/2611.33307",
-      "https://arxiv.org/abs/2611.33428",
-      "https://arxiv.org/abs/2611.33197",
-      "https://huggingface.co/blog/training-swarms"
-    ],
     "2026-11-29": [
       "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
       "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
@@ -267,6 +258,14 @@
       "https://arxiv.org/abs/2612.38023v1",
       "https://arxiv.org/abs/2612.40826v1",
       "https://arxiv.org/abs/2612.37482v1"
+    ],
+    "2026-12-29": [
+      "https://arxiv.org/abs/2612.41334v1",
+      "https://arxiv.org/abs/2612.41338v1",
+      "https://arxiv.org/abs/2612.41143v1",
+      "https://arxiv.org/abs/2612.41432v1",
+      "https://arxiv.org/abs/2612.41170v1",
+      "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/"
     ]
   },
   "finance": {
