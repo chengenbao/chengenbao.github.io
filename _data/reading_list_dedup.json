@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-11-29": [
-      "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
-      "https://pytorch.org/blog/training-a-1t-parameter-moe-on-eu-public-infrastructure-with-pytorch-and-torchtitan/",
-      "https://pytorch.org/blog/vllm-singapore-meetup-faster-prefill-agent-written-kernels-and-the-road-to-vera-rubin/",
-      "https://huggingface.co/blog/moe-expert-streaming",
-      "https://www.marktechpost.com/2026/11/24/meta-facebook-your-algorithm-llm-recommendations/",
-      "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin"
-    ],
     "2026-11-30": [
       "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
       "https://huggingface.co/blog/video-trainium3",
@@ -266,6 +257,15 @@
       "https://arxiv.org/abs/2612.41432v1",
       "https://arxiv.org/abs/2612.41170v1",
       "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/"
+    ],
+    "2026-12-30": [
+      "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "http://arxiv.org/abs/2612.45276v1",
+      "http://arxiv.org/abs/2612.45079v1",
+      "http://arxiv.org/abs/2612.45354v1",
+      "http://arxiv.org/abs/2612.45137v1",
+      "http://arxiv.org/abs/2612.40458v1",
+      "http://arxiv.org/abs/2612.44301v1"
     ]
   },
   "finance": {
