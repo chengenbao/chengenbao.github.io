@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-30-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-30</time>
+    </div>
+    <h2>冲击之下的韧性：从居民消费到全球贸易</h2>
+    <p>股市财富更像消费安全垫，关税扰动下全球贸易与国债做市展现结构性韧性。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed FEDS Notes / arXiv econ</span>
+      <span class="rl-tags">#宏观 #金融监管 #国际贸易</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-30-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
