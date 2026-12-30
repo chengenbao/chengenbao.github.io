@@ -33,6 +33,21 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card tech" href="/reading-list/2026-12-30-tech-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge tech">📰 技术速递</span>
+      <time>2026-12-30</time>
+    </div>
+    <h2>每日技术速递：量化、推测解码、KV 缓存与 GPU 运行时</h2>
+    <p>精选 7 篇：MXpand 量化、LEND/DSparse 推测解码、Cardea/Rivus KV 管理、PyTorch AMD 反向优化与独立 CUDA 运行时</p>
+    <div class="rl-meta">
+      <span class="rl-source">arXiv / PyTorch / HuggingFace</span>
+      <span class="rl-tags">量化 · 推测解码 · KV Cache · CUDA · vLLM</span>
+    </div>
+  </div>
+</a>
 <a class="rl-card math" href="/reading-list/2026-12-29-math/"><div class="rl-accent"></div><div class="rl-body"><div class="rl-top"><span class="rl-badge math">🧮 奥数题</span><time>2026-12-29</time></div><h2>角平分线与三角形存在性 / 完全平方与完全立方约数</h2><p>角平分线与三角形存在性 / 完全平方与完全立方约数</p><div class="rl-meta"><span class="rl-source">AMC 10/12 竞赛真题</span><span class="rl-tags">几何, 数论</span></div></div></a>
 <a class="rl-card finance" href="/reading-list/2026-12-29-finance-daily/">
   <div class="rl-accent"></div>
