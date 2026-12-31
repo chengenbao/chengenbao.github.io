@@ -1,12 +1,5 @@
 {
   "tech": {
-    "2026-11-30": [
-      "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "https://huggingface.co/blog/video-trainium3",
-      "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "https://huggingface.co/blog/token-pooling",
-      "https://huggingface.co/blog/agentic-evals"
-    ],
     "2026-12-01": [
       "https://arxiv.org/abs/2611.37942v1",
       "https://arxiv.org/abs/2611.37738v1",
@@ -266,6 +259,15 @@
       "http://arxiv.org/abs/2612.45137v1",
       "http://arxiv.org/abs/2612.40458v1",
       "http://arxiv.org/abs/2612.44301v1"
+    ],
+    "2026-12-31": [
+      "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+      "https://huggingface.co/blog/moe-expert-streaming",
+      "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+      "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+      "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+      "https://arxiv.org/abs/2612.42290",
+      "https://arxiv.org/abs/2612.41996"
     ]
   },
   "finance": {
