@@ -271,13 +271,6 @@
     ]
   },
   "finance": {
-    "2026-11-30": [
-      "https://www.federalreserve.gov/econres/notes/feds-notes/introducing-private-credit-into-the-financial-accounts-of-the-united-states-20261016.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/the-rise-of-semiliquid-funds-for-retail-investors-20261014.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/beyond-aggregates-measuring-manufacturing-subsector-heterogeneity-business-trends-and-outlook-survey-20261001.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/why-gold-didnt-actually-overtake-treasury-securities-as-the-worlds-favorite-reserve-asset-20260903.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/a-decade-of-u-s-cross-border-payments-efforts-20260826.html"
-    ],
     "2026-12-01": [
       "http://arxiv.org/abs/2611.34722v1",
       "http://arxiv.org/abs/2611.34234v1",
@@ -483,6 +476,13 @@
       "https://www.federalreserve.gov/econres/notes/feds-notes/why-has-global-trade-remained-resilient-despite-high-trade-policy-uncertainty-20261124.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/consumer-sentiment-still-matters-how-consumers-responded-to-the-2025-tariffs-20261211.html",
       "https://arxiv.org/abs/2612.42986"
+    ],
+    "2026-12-31": [
+      "https://www.federalreserve.gov/econres/notes/feds-notes/from-steady-buyers-to-amplifiers-long-term-investors-and-sovereign-bond-stress-20261230.html",
+      "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
+      "https://www.bis.org/speeches/20261216-build-financial-fragilities",
+      "https://www.bis.org/speeches/20261201-macroeconomic-and-financial-resilience-asia-pacific",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/monetary-policy-stance-and-commodity-cycles-in-emerging-economies-20260731.html"
     ]
   }
 }
