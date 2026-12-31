@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2026-12-31-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2026-12-31</time>
+    </div>
+    <h2>AI 供给冲击、主权债放大器与金融脆弱性</h2>
+    <p>精选 5 篇 Fed 与 BIS 文章，透视货币政策、市场流动性与全球金融韧性</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / BIS</span>
+      <span class="rl-tags">#宏观 #金融稳定</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2026-12-31-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
