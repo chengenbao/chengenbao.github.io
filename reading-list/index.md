@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2027-01-01-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2027-01-01</time>
+    </div>
+    <h2>鹰派美联储、全球高利率与 2027 年增长分化</h2>
+    <p>从美联储加息信号到中国增速放缓、全球债市高位与私募信贷流动性，梳理 2027 年开篇的财经主线。</p>
+    <div class="rl-meta">
+      <span class="rl-source">CNBC / Nikkei Asia / J.P. Morgan / Reuters / CEPR</span>
+      <span class="rl-tags">#美联储 #全球债市 #私募信贷</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2027-01-01-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
