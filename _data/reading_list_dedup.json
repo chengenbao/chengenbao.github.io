@@ -1,14 +1,5 @@
 {
   "tech": {
-    "2026-12-01": [
-      "https://arxiv.org/abs/2611.37942v1",
-      "https://arxiv.org/abs/2611.37738v1",
-      "https://arxiv.org/abs/2611.35587v1",
-      "https://arxiv.org/abs/2611.37838v1",
-      "https://arxiv.org/abs/2611.36480v1",
-      "https://arxiv.org/abs/2611.35524v1",
-      "https://arxiv.org/abs/2611.37952v1"
-    ],
     "2026-12-02": [
       "https://arxiv.org/abs/2611.39032",
       "https://arxiv.org/abs/2611.39751",
@@ -268,6 +259,14 @@
       "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
       "https://arxiv.org/abs/2612.42290",
       "https://arxiv.org/abs/2612.41996"
+    ],
+    "2027-01-01": [
+      "https://arxiv.org/abs/2612.48034",
+      "https://arxiv.org/abs/2612.48743",
+      "https://arxiv.org/abs/2612.47987",
+      "https://arxiv.org/abs/2612.47964",
+      "https://arxiv.org/abs/2612.49098",
+      "https://arxiv.org/abs/2612.48893"
     ]
   },
   "finance": {
