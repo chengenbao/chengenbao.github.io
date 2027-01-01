@@ -270,13 +270,6 @@
     ]
   },
   "finance": {
-    "2026-12-01": [
-      "http://arxiv.org/abs/2611.34722v1",
-      "http://arxiv.org/abs/2611.34234v1",
-      "http://arxiv.org/abs/2611.37691v1",
-      "http://arxiv.org/abs/2611.37124v1",
-      "http://arxiv.org/abs/2611.35740v1"
-    ],
     "2026-12-02": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/vietnams-export-boom-to-the-u-s-the-role-of-Chinese-firms-20260717.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/detecting-tariff-effects-on-consumer-prices-in-real-time-part-II-20260408.html",
@@ -482,6 +475,13 @@
       "https://www.bis.org/speeches/20261216-build-financial-fragilities",
       "https://www.bis.org/speeches/20261201-macroeconomic-and-financial-resilience-asia-pacific",
       "https://www.federalreserve.gov/econres/notes/feds-notes/monetary-policy-stance-and-commodity-cycles-in-emerging-economies-20260731.html"
+    ],
+    "2027-01-01": [
+      "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLVRSa2JBUnVZMXkzdVJhT1YtczYwQmZnQ3pvT3o4MVlzdkJ4NlFzRVZKRDVKVEFZTFhJa2I3eWFMSGlkbkRKcXZmZnJfcFcxNXB6SkZOVU9pdF9uUW8wdHlwVDNpand0WUlhUUxVY0Nyd0pIOUtUQzBmZlpZcFZXY2hTTDVVaUd1NWxtelgzY1gyaktkOFZpeGFiYzBYMTQwWFZMTkNQZ21qSWVVTnM0UWNRZ1dDekYtdm8wT9IBwgFBVV95cUxNbmtGQnpzU29lVXRpMG5OMXZDMDhpNnI0TkxaRkUwYTVDSV9GYTlGVm5rQnZiSzVZVUJKeHFiMWpJMHk4X196ZzJIUzBsWUhlRlhOMmdkZ3YzS2tVZm14QVdqb3VNYTdvWmp3MkpVclpROW1mVFRnNXllSmE2UzM5VDEzZ2tQbWpOVmVWYUNsZ1BuNDNXS3VqNGtUaVBSMGpIYVRUV09UdlJzWl9rQ2w2WkdlTk1QM3phY09qVlpHRHB3dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMXZ4TG9hWHQxSGY3MmVfb2hDcU9Hb0dYWmRIOEM3dGFzMFhSdmtGNU1IcGdLUjFQdmtGbUNBTlNSeWVyZ3Y4QWlOcG9yS0JJbDdzRlRObkZnODBwV2RnX0FWNjZ0RUo2cXFYOEtNcE1EenpBb1pMelBTRFFZX1FKa0JaSXNCejVrbm1vdTUxMHpUcVZNRFBuLVhB?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUEJkempwWElibnZjandiaVlwVFpsZUNzVDFWSnIwcFRRdFNRTnowZERYOTVxUXdxYmZSZlJpV0lsM2xqUW5tNExnelp1djVramN0d182U2NwV0pSYjlRRTVQeXFrTURqbnlhVGU1LWo1MnFlSmY4U2JXVHh2ZDFaZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmhSY2dqcDZ5RG1TcFhGbFVFU3lXcEIxLV93MjdVdjBTaFNxeU1UT1NlUjJFcmkwTjdyWGRvekUxU09DMlYwVVExZGdoMWc2NFV6UTNYcVdFaThKYjZEVTJZeGN3QXF0Q0RXelg3UF82WXAxOEFkMDAyQmlnMlFmZVpWZ1ZJQVF6YkRDZXVhZGFaR3BNZ0lEV2hXS2VGUENkQ3VLM203YjZJNUZmODViUmFUc0Q3R3l1c3dwSU9lZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "https://news.google.com/rss/articles/CBMilAFBVV95cUxPay1SRDlFRWNwS1Jsd1d6TXpQUnVqZWRTbjhfVE1nOERCOTFNMkhQSUhtQjFkQl9WcFlEaUxxbVlBRTNIU3lpWWlkWVluM1QtZUx2RGtFMkRFXy1YeTZhbmJGNU9EakNpSEFCeFBVWlY3VF9xVVdXYnQ1Q0ljTFNFa05kU2RnbFFJd01TSGtJOUUtcEF6?oc=5&hl=en-US&gl=US&ceid=US:en"
     ]
   }
 }
