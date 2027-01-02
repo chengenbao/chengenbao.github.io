@@ -1,13 +1,5 @@
 {
   "tech": {
-    "2026-12-02": [
-      "https://arxiv.org/abs/2611.39032",
-      "https://arxiv.org/abs/2611.39751",
-      "https://pytorch.org/blog/torchtlx/",
-      "https://arxiv.org/abs/2611.41720",
-      "https://arxiv.org/abs/2611.41906",
-      "https://arxiv.org/abs/2611.35429"
-    ],
     "2026-12-03": [
       "https://pytorch.org/blog/fast-by-default-compile-time-heuristics-for-helion-kernels/",
       "https://pytorch.org/blog/torchtlx/",
@@ -267,6 +259,15 @@
       "https://arxiv.org/abs/2612.47964",
       "https://arxiv.org/abs/2612.49098",
       "https://arxiv.org/abs/2612.48893"
+    ],
+    "2027-01-02": [
+      "http://arxiv.org/abs/2612.50342",
+      "http://arxiv.org/abs/2612.51084",
+      "http://arxiv.org/abs/2612.49615",
+      "http://arxiv.org/abs/2612.50466",
+      "http://arxiv.org/abs/2612.50938",
+      "http://arxiv.org/abs/2612.50328",
+      "http://arxiv.org/abs/2612.51023"
     ]
   },
   "finance": {
