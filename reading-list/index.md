@@ -33,6 +33,22 @@ permalink: /reading-list/
   </div>
 
   <div class="rl-grid">
+<a class="rl-card finance" href="/reading-list/2027-01-02-finance-daily/">
+  <div class="rl-accent"></div>
+  <div class="rl-body">
+    <div class="rl-top">
+      <span class="rl-badge finance">💰 财经精选</span>
+      <time>2027-01-02</time>
+    </div>
+    <h2>私募信贷入表、黄金储备真相与 AI 购物定价</h2>
+    <p>美联储资金流量账户扩容、基金流动性风险、国际储备格局与平台微观机制，精选 5 篇财经研究。</p>
+    <div class="rl-meta">
+      <span class="rl-source">Fed / arXiv econ</span>
+      <span class="rl-tags">#宏观 #金融稳定 #国际储备</span>
+    </div>
+  </div>
+</a>
+
 <a class="rl-card tech" href="/reading-list/2027-01-02-tech-daily/">
   <div class="rl-accent"></div>
   <div class="rl-body">
