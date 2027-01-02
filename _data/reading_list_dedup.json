@@ -271,13 +271,6 @@
     ]
   },
   "finance": {
-    "2026-12-02": [
-      "https://www.federalreserve.gov/econres/notes/feds-notes/vietnams-export-boom-to-the-u-s-the-role-of-Chinese-firms-20260717.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/detecting-tariff-effects-on-consumer-prices-in-real-time-part-II-20260408.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/the-price-of-bank-funding-behind-private-credit-evidence-from-business-development-companies-20260807.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/technology-shocks-the-ai-boomandthe-u-s-current-account-20260714.html",
-      "https://www.federalreserve.gov/econres/notes/feds-notes/banks-in-the-age-of-stablecoins-lessons-from-their-historical-responses-to-financial-innovations-20260501.html"
-    ],
     "2026-12-03": [
       "https://www.federalreserve.gov/econres/notes/feds-notes/beyond-the-factory-gate-the-continued-importance-of-goods-production-20261002.html",
       "https://www.federalreserve.gov/econres/notes/feds-notes/decoupling-direct-investment-american-firms-retreat-from-china-20260925.html",
@@ -483,6 +476,13 @@
       "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUEJkempwWElibnZjandiaVlwVFpsZUNzVDFWSnIwcFRRdFNRTnowZERYOTVxUXdxYmZSZlJpV0lsM2xqUW5tNExnelp1djVramN0d182U2NwV0pSYjlRRTVQeXFrTURqbnlhVGU1LWo1MnFlSmY4U2JXVHh2ZDFaZQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZmhSY2dqcDZ5RG1TcFhGbFVFU3lXcEIxLV93MjdVdjBTaFNxeU1UT1NlUjJFcmkwTjdyWGRvekUxU09DMlYwVVExZGdoMWc2NFV6UTNYcVdFaThKYjZEVTJZeGN3QXF0Q0RXelg3UF82WXAxOEFkMDAyQmlnMlFmZVpWZ1ZJQVF6YkRDZXVhZGFaR3BNZ0lEV2hXS2VGUENkQ3VLM203YjZJNUZmODViUmFUc0Q3R3l1c3dwSU9lZw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "https://news.google.com/rss/articles/CBMilAFBVV95cUxPay1SRDlFRWNwS1Jsd1d6TXpQUnVqZWRTbjhfVE1nOERCOTFNMkhQSUhtQjFkQl9WcFlEaUxxbVlBRTNIU3lpWWlkWVluM1QtZUx2RGtFMkRFXy1YeTZhbmJGNU9EakNpSEFCeFBVWlY3VF9xVVdXYnQ1Q0ljTFNFa05kU2RnbFFJd01TSGtJOUUtcEF6?oc=5&hl=en-US&gl=US&ceid=US:en"
+    ],
+    "2027-01-02": [
+      "https://www.federalreserve.gov/econres/notes/feds-notes/introducing-private-credit-into-the-financial-accounts-of-the-united-states-20261016.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/liquidity-transformation-risks-in-u-s-bank-loan-and-high-yield-mutual-funds-a-2026-update-20260819.html",
+      "https://www.federalreserve.gov/econres/notes/feds-notes/why-gold-didnt-actually-overtake-treasury-securities-as-the-worlds-favorite-reserve-asset-20260903.html",
+      "https://arxiv.org/abs/2612.49586",
+      "https://arxiv.org/abs/2612.49572"
     ]
   }
 }
